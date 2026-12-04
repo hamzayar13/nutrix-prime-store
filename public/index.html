@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nutrix Prime Nutrition</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/store.css">
+
+</head>
+<body>
+<div class="announce"><div class="wrap"><span><b>Cash on delivery</b><span class="hm"> across Pakistan</span> &middot; Free delivery over PKR 6,000</span><span class="r">WhatsApp <b>0348 6206695</b></span></div></div>
+
+<header class="site">
+  <div class="wrap bar">
+    <button class="ib burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <a class="logo" href="#top" aria-label="Nutrix Prime Nutrition, home"><span id="logoMk"></span><span class="wm">Nutrix <span>Prime</span><small>NUTRITION</small></span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#shop">Shop</a><a href="#goals">By goal</a><a href="#batch">Check your tub</a><a href="#delivery">Delivery</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="actions">
+      <button class="ib" id="searchBtn" aria-label="Search products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+      <button class="ib" id="openCart" aria-label="Open cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h3l2.2 11h10.6L21 7H7"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17.5" cy="19.5" r="1.3"/></svg><span class="n" id="cartN">0</span></button>
+    </div>
+  </div>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Menu">
+  <a href="#shop">Shop</a><a href="#goals">By goal</a><a href="#batch">Check your tub</a><a href="#delivery">Delivery</a><a href="#faq">FAQ</a>
+  <div class="mc"><b>Order help</b>WhatsApp 0348 6206695<br>876/877, Block R3, Johar Town, Lahore</div>
+</nav>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Johar Town, Lahore &middot; Delivering Pakistan-wide</p>
+        <h1>Fuel your <em>greatness.</em></h1>
+        <p class="lead">Protein, creatine, pre-workout and daily basics. Sealed packs from our Lahore counter to your door, and you pay when it arrives.</p>
+        <div class="cta">
+          <a class="btn" href="#shop">Shop supplements</a>
+          <a class="btn line" href="#goals">Shop by goal</a>
+        </div>
+        <ul class="facts"><li>Cash on delivery</li><li>Batch-coded packs</li><li>WhatsApp support</li></ul>
+      </div>
+      <div class="stage" id="stage" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <section class="goals" id="goals">
+    <div class="wrap">
+      <div class="sh"><h2>Start with your goal</h2><p class="k">Tap one to filter the shop</p></div>
+      <div class="gtiles" id="gtiles"></div>
+    </div>
+  </section>
+
+  <section id="shop">
+    <div class="wrap">
+      <div class="sh">
+        <div><h2>The shop</h2><p class="k" id="count" style="margin-top:10px"></p></div>
+        <div class="tools">
+          <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><label class="sr" for="q">Search products</label><input id="q" type="search" placeholder="Search whey, creatine…" autocomplete="off"></div>
+          <label class="sr" for="sort">Sort products</label>
+          <select id="sort"><option value="feat">Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select>
+        </div>
+      </div>
+      <div class="chips" id="cats" role="group" aria-label="Categories"></div>
+      <div class="flt" id="flt" hidden></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="batch" id="batch">
+    <div class="wrap">
+      <div>
+        <div class="sh"><h2>Check your tub</h2></div>
+        <p class="big">Fake supplements are common. Every Nutrix Prime pack is sealed and batch-coded, and you can check yours in a minute.</p>
+        <div class="cta"><a class="btn" id="verifyBtn" href="#" target="_blank" rel="noopener">Verify a batch on WhatsApp</a></div>
+      </div>
+      <div class="label">
+        <h3>Batch check</h3>
+        <p class="sub">Per pack &middot; takes about 1 minute</p>
+        <ul>
+          <li><b>Seal</b><span>Foil seal under the lid, unbroken and printed.</span></li>
+          <li><b>Batch code</b><span>Printed on the pack together with the expiry date.</span></li>
+          <li><b>Send the code</b><span>Message the batch code to our WhatsApp and we confirm it against our stock record.</span></li>
+          <li><b>Not right?</b><span>Do not use it. Message us with photos and we will sort it out.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <div class="wrap">
+      <div class="sh"><h2>How ordering works</h2><p class="k">4 steps &middot; no account needed</p></div>
+      <ol class="rail">
+        <li><b>Choose</b><span>Pick products, size and flavour, then add to cart.</span></li>
+        <li><b>Details</b><span>Enter your name, mobile, city and full address.</span></li>
+        <li><b>Confirm</b><span>You get an order number. We confirm by call or WhatsApp.</span></li>
+        <li><b>Receive</b><span>We dispatch by courier with tracking. Pay on delivery or by transfer.</span></li>
+      </ol>
+      <div class="dpt">
+        <dl class="spec">
+          <div><dt>Delivery</dt><dd>All over Pakistan by courier, usually 2 to 5 working days.</dd></div>
+          <div><dt>Delivery fee</dt><dd id="feeTxt"></dd></div>
+          <div><dt>Payment</dt><dd>Cash on delivery, bank transfer, JazzCash or Easypaisa.</dd></div>
+          <div><dt>Transfers</dt><dd>We send the account details on WhatsApp after you place your order.</dd></div>
+          <div><dt>Exchanges</dt><dd>Wrong or damaged items are replaced. Sealed items can be exchanged within 7 days.</dd></div>
+        </dl>
+        <div class="track" id="track">
+          <h3>Track your order</h3>
+          <p>Enter your order number and the mobile number you ordered with.</p>
+          <form class="tform" id="tform" novalidate>
+            <div class="fld"><label for="tid">Order number</label><input id="tid" placeholder="NP-261129-K7M2Q" autocomplete="off" autocapitalize="characters"></div>
+            <div class="fld"><label for="tphone">Mobile number</label><input id="tphone" inputmode="tel" placeholder="03XX XXXXXXX" autocomplete="tel"></div>
+            <button class="btn block" type="submit" id="tgo">Check status</button>
+          </form>
+          <div class="tres" id="tres" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="sh"><h2>Questions</h2></div>
+      <div>
+        <details><summary>How do I know the product is genuine?</summary><p>Packs are sealed and carry a batch code. Send us the code on WhatsApp and we confirm it against our stock record. If the seal is broken on arrival, refuse the parcel and message us.</p></details>
+        <details><summary>Can I pay when the parcel arrives?</summary><p>Yes. Cash on delivery is available everywhere we deliver. You can also pay by bank transfer, JazzCash or Easypaisa.</p></details>
+        <details><summary>How long does delivery take?</summary><p>Most parcels reach major cities in 2 to 5 working days. Remote areas can take longer. You get a courier tracking number once the parcel is dispatched.</p></details>
+        <details><summary>What if I get the wrong item or a damaged pack?</summary><p>Message us on WhatsApp within 24 hours of delivery with a photo of the parcel and the pack. We replace wrong or damaged items.</p></details>
+        <details><summary>Can I return an opened supplement?</summary><p>For hygiene and safety we cannot take back opened tubs or packs. Unopened, sealed items can be exchanged within 7 days of delivery.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div><div class="wm">Nutrix <span>Prime</span><small>NUTRITION</small></div><p style="margin-top:16px">Fuel your greatness.</p></div>
+      <div><h4>Visit &amp; contact</h4><p>876/877, Block R3<br>Johar Town, Lahore</p><p>WhatsApp: <a href="https://wa.me/923486206695" target="_blank" rel="noopener">0348 6206695</a></p><p>Proprietor: Atif Ali</p></div>
+      <div><h4>Shop</h4><p><a href="#shop">All products</a></p><p><a href="#goals">Shop by goal</a></p><p><a href="#batch">Check your tub</a></p><p><a href="#delivery">Delivery &amp; payment</a></p></div>
+    </div>
+    <p class="legal">Dietary supplements are not medicines and are not intended to diagnose, treat or cure any disease. Read the label and speak to a doctor if you are pregnant, under 18 or have a medical condition. &copy; Nutrix Prime Nutrition.</p>
+  </div>
+</footer>
+
+<div class="cartbar" id="cartbar" hidden><div class="ct"><span id="cbN"></span><b id="cbT"></b></div><button class="btn" id="cbBtn">View cart</button></div>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <div class="dh"><h3 id="dTitle">Your cart</h3><button class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <div class="dc" id="dc"></div>
+</aside>
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Product options"></div>
+<div class="toast" id="toast" hidden role="status"></div>
+
+<script src="/assets/store.js"></script>
+</body>
+</html>
